@@ -10,7 +10,7 @@
 [![Size](https://img.shields.io/badge/Portable%20EXE-~670%20KB-2EA043?style=flat-square)](https://github.com/PwnHero/tekken-8-fps-unlocker/releases/latest)
 [![FPS Range](https://img.shields.io/badge/Target%20FPS-30%20to%201000-1F6FEB?style=flat-square)](#what-it-does)
 [![Game Speed](https://img.shields.io/badge/Game%20Speed-Locked%2060%20Hz%20(1.0x)-8957E5?style=flat-square)](#what-it-does)
-[![Mode](https://img.shields.io/badge/Use-Offline%20Only-D97706?style=flat-square)](#offline-use-and-legal-notice)
+[![Mode](https://img.shields.io/badge/Use-Offline%20%26%20Friend%20Matches-D97706?style=flat-square)](#intended-use-and-legal-notice)
 [![Network](https://img.shields.io/badge/Telemetry-None%20%2F%20Offline-57606A?style=flat-square)](#safety-and-verification)
 
 **[Full Guide (PwnHero Blog)](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker)** · **[Download v0.0.1 (Roger Jr.) (.exe)](https://github.com/PwnHero/tekken-8-fps-unlocker/releases/download/v0.0.1/Tekken8FPSUnlocker.exe)** · **[Releases](https://github.com/PwnHero/tekken-8-fps-unlocker/releases)** · **[Issues](https://github.com/PwnHero/tekken-8-fps-unlocker/issues)**
@@ -18,7 +18,9 @@
 </div>
 
 > [!IMPORTANT]
-> **For offline use only.** Use this utility strictly in offline modes such as Practice Mode, Arcade, Story, replays, and local versus. Do not use it in online ranked matches, quick matches, or online lounges.
+> **For offline modes and private online matches vs. friends only.** Use this utility in offline modes (Practice Mode, Arcade, Story, replays, and local versus) or in **private online matches vs. friends** who agree to it (best when both players run it). Do not use it in public ranked matches, quick matches, tournaments, or public online lounges.
+>
+> **Fair play note:** For roughly 95% of matches the advantage of unlocked FPS is very small, but at very high levels of play the snappier input feel and slightly faster visual reaction time can still give an edge, especially when cross platform play is enabled since console players cannot run the game above 60 FPS due to hardware limitations. Keep online use strictly to private matches with friends.
 
 Tekken 8 caps rendering at 60 FPS on PC even on 120 Hz, 144 Hz, and 240 Hz monitors. Tekken 8 FPS Unlocker is a lightweight, standalone Windows executable by [PwnHero](https://pwnhero.com) that unlocks the real rendering frame rate from 30 to 1000 FPS while keeping gameplay speed locked at normal 1.0x (60 Hz).
 
@@ -82,10 +84,10 @@ You can confirm this directly under the **Behavior** tab on VirusTotal, which sh
 * **Permission error when attaching:** Run `Tekken8FPSUnlocker.exe` as Administrator if Steam or Tekken 8 runs elevated.
 * **Bugs or patch reports:** Open a ticket on [GitHub Issues](https://github.com/PwnHero/tekken-8-fps-unlocker/issues).
 
-## Offline Use and Legal Notice
+## Intended Use and Legal Notice
 
-* **Offline use only:** Built strictly for offline play (Practice Mode, Arcade, Story, replays, and local versus). Do not use online.
+* **Offline and private friend matches only:** Built for offline play (Practice Mode, Arcade, Story, replays, and local versus) and **private online matches vs. friends** who agree to it. Do not use in public ranked matches, quick matches, tournaments, or public online lounges.
 * **Independent utility:** Tekken 8 FPS Unlocker is an independent fan utility and is not affiliated with, sponsored by, or endorsed by Bandai Namco Entertainment or TEKKEN 8.
-* **License:** Free for personal, offline use only. Provided as is without warranty. See [LICENSE](LICENSE).
+* **License:** Free for personal use in offline modes and private friend matches only. Provided as is without warranty. See [LICENSE](LICENSE).
 
 Built by **[PwnHero](https://pwnhero.com)**.
