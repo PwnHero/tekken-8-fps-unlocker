@@ -1,0 +1,9 @@
+*.exe
+*.dll
+*.ini
+*.log
+*.pdb
+*.obj
+*.lib
+src/
+dist/
