@@ -4,10 +4,10 @@
 
 # Tekken 8 FPS Unlocker
 
-### Standalone 656 KB Windows FPS unlocker for Tekken 8 with locked 60 Hz game speed and a minimal F1 menu
+### Standalone 670 KB Windows FPS unlocker for Tekken 8 with locked 60 Hz game speed and a minimal F1 menu
 
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=flat-square)](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker)
-[![Size](https://img.shields.io/badge/Portable%20EXE-~656%20KB-2EA043?style=flat-square)](https://github.com/PwnHero/tekken-8-fps-unlocker/releases/latest)
+[![Size](https://img.shields.io/badge/Portable%20EXE-~670%20KB-2EA043?style=flat-square)](https://github.com/PwnHero/tekken-8-fps-unlocker/releases/latest)
 [![FPS Range](https://img.shields.io/badge/Target%20FPS-30%20to%201000-1F6FEB?style=flat-square)](#what-it-does)
 [![Game Speed](https://img.shields.io/badge/Game%20Speed-Locked%2060%20Hz%20(1.0x)-8957E5?style=flat-square)](#what-it-does)
 [![Mode](https://img.shields.io/badge/Use-Offline%20Only-D97706?style=flat-square)](#offline-use-and-legal-notice)
@@ -28,7 +28,7 @@ Tekken 8 caps rendering at 60 FPS on PC even on 120 Hz, 144 Hz, and 240 Hz monit
 * **Locked 60 Hz gameplay speed:** Keeps fighting logic and animation timing fixed at standard 1.0x speed so the game never runs in fast motion.
 * **Automatic speed safeguard:** Monitors game timing and automatically restores stock 60 FPS if a future game update changes frame pacing.
 * **Minimal F1 menu:** Starts hidden at launch. Press `F1` in game for four clean controls: Enable custom FPS, target FPS input with step buttons, Apply, and Save. No watermarks or clutter.
-* **Single portable executable:** About 656 KB with zero installers, zero external runtimes, and zero modifications to your Tekken 8 installation files on disk.
+* **Single portable executable:** About 670 KB with zero installers, zero external runtimes, and zero modifications to your Tekken 8 installation files on disk.
 
 ## How It Works
 
@@ -58,16 +58,16 @@ This repository publishes the compiled release binary only. To keep downloads tr
 
 * **Unpacked and clean:** The executable is not packed or obfuscated, opens zero network connections, collects zero telemetry, and never modifies Tekken 8 files on disk.
 * **Official releases only:** Download exclusively from [GitHub Releases](https://github.com/PwnHero/tekken-8-fps-unlocker/releases) or via the official guide on [pwnhero.com](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker).
-* **Verify SHA256 before running:** Compare your download against the published checksum (also included in `SHA256SUMS.txt` on each release) or inspect the live [VirusTotal report for v0.0.1 (Roger Jr.)](https://www.virustotal.com/gui/file/90b143db94fc79e78a0f278fbb5596b2c5e94f1b042fb3891b8bb5281370d696):
+* **Verify SHA256 before running:** Compare your download against the published checksum (also included in `SHA256SUMS.txt` on each release) or inspect the live [VirusTotal report for v0.0.1 (Roger Jr.)](https://www.virustotal.com/gui/file/bec770e38d4125ecc45dcf1fa48bf0eafb43ae3543e4358837987e1b3a85fcb3):
 
 ```powershell
 Get-FileHash .\Tekken8FPSUnlocker.exe -Algorithm SHA256
-# Expected (v0.0.1 Roger Jr.): 90B143DB94FC79E78A0F278FBB5596B2C5E94F1B042FB3891B8BB5281370D696
+# Expected (v0.0.1 Roger Jr.): BEC770E38D4125ECC45DCF1FA48BF0EAFB43AE3543E4358837987E1B3A85FCB3
 ```
 
 ### Why a Few Generic ML Scanners Flag It
 
-Major security engines on [VirusTotal](https://www.virustotal.com/gui/file/90b143db94fc79e78a0f278fbb5596b2c5e94f1b042fb3891b8bb5281370d696) including Malwarebytes, Bitdefender, Kaspersky, ESET, CrowdStrike, SentinelOne, Avast, and AVG report `Tekken8FPSUnlocker.exe` as clean. A small number of generic machine learning and PUA heuristics may still flag it, which is standard for standalone game tools for three reasons:
+Major security engines on [VirusTotal](https://www.virustotal.com/gui/file/bec770e38d4125ecc45dcf1fa48bf0eafb43ae3543e4358837987e1b3a85fcb3) including Microsoft Defender, Malwarebytes, Bitdefender, Kaspersky, ESET, CrowdStrike, SentinelOne, Avast, and AVG report `Tekken8FPSUnlocker.exe` as clean. A small number of generic machine learning and PUA heuristics may still flag it, which is standard for standalone game tools for three reasons:
 
 * The executable is unsigned (no paid commercial code signing certificate).
 * To stay a single portable file, it unpacks its own local helper files into `%LOCALAPPDATA%\Tekken8FPSUnlocker\` on first run.
