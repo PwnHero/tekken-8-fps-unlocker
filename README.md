@@ -7,13 +7,13 @@
 ### Standalone 670 KB Windows FPS unlocker for Tekken 8 with locked 60 Hz game speed and a minimal F1 menu
 
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=flat-square)](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker)
-[![Size](https://img.shields.io/badge/Portable%20EXE-~670%20KB-2EA043?style=flat-square)](https://github.com/PwnHero/tekken-8-fps-unlocker/releases/latest)
+[![Prerelease](https://img.shields.io/badge/Prerelease-Free%20by%20Request-2EA043?style=flat-square)](#request-access)
 [![FPS Range](https://img.shields.io/badge/Target%20FPS-30%20to%201000-1F6FEB?style=flat-square)](#what-it-does)
 [![Game Speed](https://img.shields.io/badge/Game%20Speed-Locked%2060%20Hz%20(1.0x)-8957E5?style=flat-square)](#what-it-does)
 [![Mode](https://img.shields.io/badge/Use-Offline%20%26%20Friend%20Matches-D97706?style=flat-square)](#intended-use-and-legal-notice)
 [![Network](https://img.shields.io/badge/Telemetry-None%20%2F%20Offline-57606A?style=flat-square)](#safety-and-verification)
 
-**[Full Guide (PwnHero Blog)](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker)** · **[Download v0.0.1 (Roger Jr.) (.exe)](https://github.com/PwnHero/tekken-8-fps-unlocker/releases/download/v0.0.1/Tekken8FPSUnlocker.exe)** · **[Releases](https://github.com/PwnHero/tekken-8-fps-unlocker/releases)** · **[Issues](https://github.com/PwnHero/tekken-8-fps-unlocker/issues)**
+**[Full Guide (PwnHero Blog)](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker)** · **[Request Prerelease Access](#request-access)** · **[Issues](https://github.com/PwnHero/tekken-8-fps-unlocker/issues)**
 
 </div>
 
@@ -23,6 +23,23 @@
 > **Fair play note:** For roughly 95% of matches the advantage of unlocked FPS is very small, but at very high levels of play the snappier input feel and slightly faster visual reaction time can still give an edge, especially when cross platform play is enabled since console players cannot run the game above 60 FPS due to hardware limitations. Keep online use strictly to private matches with friends.
 
 Tekken 8 caps rendering at 60 FPS on PC even on 120 Hz, 144 Hz, and 240 Hz monitors. Tekken 8 FPS Unlocker is a lightweight, standalone Windows executable by [PwnHero](https://pwnhero.com) that unlocks the real rendering frame rate from 30 to 1000 FPS while keeping gameplay speed locked at normal 1.0x (60 Hz).
+
+## Request Access
+
+The current **v0.0.1 (Roger Jr.) prerelease** (`~670 KB` portable Windows executable) is **free by request** and is not posted as an open public download. Sharing builds manually helps keep usage focused on offline play and private matches with friends.
+
+To request access to the prerelease build, message **PwnHero (Aotrx)** on any of the platforms below:
+
+<p>
+  <a href="https://discord.gg/cFVFsmNz44"><img src="https://img.shields.io/badge/Request%20on-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Request on Discord"></a>
+  <a href="https://www.reddit.com/user/Aotrx/"><img src="https://img.shields.io/badge/Request%20on-Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Request on Reddit"></a>
+  <a href="https://t.me/Aotrx"><img src="https://img.shields.io/badge/Request%20on-Telegram-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" alt="Request on Telegram"></a>
+</p>
+
+* **Discord:** [discord.gg/cFVFsmNz44](https://discord.gg/cFVFsmNz44)
+* **Reddit:** [reddit.com/user/Aotrx](https://www.reddit.com/user/Aotrx/)
+* **Telegram:** [t.me/Aotrx](https://t.me/Aotrx)
+* **Full Guide:** [pwnhero.com/resources/blog/tekken-8-fps-unlocker](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker)
 
 ## What It Does
 
@@ -38,10 +55,11 @@ When launched alongside Tekken 8, the utility adjusts the active frame rate limi
 
 ## How to Use (Windows 10 & 11)
 
-1. Download `Tekken8FPSUnlocker.exe` from [GitHub Releases](https://github.com/PwnHero/tekken-8-fps-unlocker/releases/latest).
-2. Launch **Tekken 8**, then run `Tekken8FPSUnlocker.exe` (you can also open the executable first and it will wait for the game).
-3. Press **`F1`** in game to open or close the menu.
-4. Check **Enable custom FPS**, choose your target FPS (30 to 1000), and click **Apply** or **Save**.
+1. Request the `v0.0.1 (Roger Jr.)` prerelease build via [Discord](https://discord.gg/cFVFsmNz44), [Reddit](https://www.reddit.com/user/Aotrx/), or [Telegram](https://t.me/Aotrx) (free by request).
+2. Verify the SHA256 hash of `Tekken8FPSUnlocker.exe` against the checksum below.
+3. Launch **Tekken 8**, then run `Tekken8FPSUnlocker.exe` (you can also open the executable first and it will wait for the game).
+4. Press **`F1`** in game to open or close the menu.
+5. Check **Enable custom FPS**, choose your target FPS (30 to 1000), and click **Apply** or **Save**.
    * Click the minus or plus buttons to step by 10 FPS (hold `Shift` to step by 1 FPS), or click the number box to type a custom value.
    * Click **Save** so your preference applies automatically next time you launch the tool.
 
@@ -56,11 +74,11 @@ Running `Tekken8FPSUnlocker.exe --linux-proxy` extracts a Proton helper bundle a
 
 ## Safety and Verification
 
-This repository publishes the compiled release binary only. To keep downloads transparent and verifiable:
+The prerelease executable is distributed directly upon request rather than as an open public download. To keep every build transparent and verifiable:
 
 * **Unpacked and clean:** The executable is not packed or obfuscated, opens zero network connections, collects zero telemetry, and never modifies Tekken 8 files on disk.
-* **Official releases only:** Download exclusively from [GitHub Releases](https://github.com/PwnHero/tekken-8-fps-unlocker/releases) or via the official guide on [pwnhero.com](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker).
-* **Verify SHA256 before running:** Compare your download against the published checksum (also included in `SHA256SUMS.txt` on each release) or inspect the live [VirusTotal report for v0.0.1 (Roger Jr.)](https://www.virustotal.com/gui/file/bec770e38d4125ecc45dcf1fa48bf0eafb43ae3543e4358837987e1b3a85fcb3):
+* **Official channels only:** Only trust builds received directly from PwnHero (Aotrx) via the official channels listed above or through [pwnhero.com](https://pwnhero.com/resources/blog/tekken-8-fps-unlocker).
+* **Verify SHA256 before running:** Compare the file you receive against the published checksum (also stored in `SHA256SUMS.txt`) and inspect the live [VirusTotal report for v0.0.1 (Roger Jr.)](https://www.virustotal.com/gui/file/bec770e38d4125ecc45dcf1fa48bf0eafb43ae3543e4358837987e1b3a85fcb3):
 
 ```powershell
 Get-FileHash .\Tekken8FPSUnlocker.exe -Algorithm SHA256
@@ -75,12 +93,12 @@ Major security engines on [VirusTotal](https://www.virustotal.com/gui/file/bec77
 * To stay a single portable file, it unpacks its own local helper files into `%LOCALAPPDATA%\Tekken8FPSUnlocker\` on first run.
 * It attaches to Tekken 8 in memory to lift the frame rate cap and display the `F1` overlay menu.
 
-You can confirm this directly under the **Behavior** tab on VirusTotal, which shows zero network connections and zero IDS or Sigma alerts. Always verify that your local SHA256 hash matches the release above before allowing it through Windows SmartScreen.
+You can confirm this directly under the **Behavior** tab on VirusTotal, which shows zero network connections and zero IDS or Sigma alerts. Always verify that your local SHA256 hash matches the checksum above before allowing it through Windows SmartScreen.
 
 ## Troubleshooting
 
 * **F1 menu does not appear:** Make sure Tekken 8 is open and in focus, then check `%LOCALAPPDATA%\Tekken8FPSUnlocker\unlocker.log`.
-* **FPS stays at 60 after a game update:** As a safety measure, the utility keeps stock 60 FPS if a new Tekken 8 patch changes timing until an updated release is published.
+* **FPS stays at 60 after a game update:** As a safety measure, the utility keeps stock 60 FPS if a new Tekken 8 patch changes timing until an updated prerelease build is available.
 * **Permission error when attaching:** Run `Tekken8FPSUnlocker.exe` as Administrator if Steam or Tekken 8 runs elevated.
 * **Bugs or patch reports:** Open a ticket on [GitHub Issues](https://github.com/PwnHero/tekken-8-fps-unlocker/issues).
 
